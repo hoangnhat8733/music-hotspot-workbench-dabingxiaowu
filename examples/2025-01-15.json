@@ -1,0 +1,229 @@
+{
+  "is_demo": true,
+  "date": "2025-01-15",
+  "updated_at": "2025-01-15T18:00:00+08:00",
+  "selection": {
+    "checked_at": "2025-01-15T18:00:00+08:00",
+    "pick": {
+      "title": "月台上的纸风筝",
+      "version": "示例歌手甲 · 发行版",
+      "reason": "示例综合榜第 1，示例新歌榜第 2。模拟了新歌跨榜和观众点歌同时出现的情形。",
+      "action": "找一段木吉他能撑住的副歌。唱完后用一句话说说这段旋律让你想到的画面。",
+      "sources": [
+        {
+          "label": "示例综合榜",
+          "url": "https://example.com/charts/overview"
+        },
+        {
+          "label": "示例新歌榜",
+          "url": "https://example.com/charts/new"
+        }
+      ]
+    },
+    "watch": [
+      {
+        "title": "窗边电影院",
+        "version": "示例歌手乙 · 发行版",
+        "reason": "两期示例综合榜都排第 2，可以继续找独立创作者的翻唱。",
+        "action": "等下一期榜单，复查榜位和独立创作者的翻唱。",
+        "sources": [
+          {
+            "label": "示例综合榜",
+            "url": "https://example.com/charts/overview"
+          }
+        ]
+      },
+      {
+        "title": "一格云影",
+        "version": "示例乐队甲 · 器乐版",
+        "reason": "适合给短口白垫底，样例展示如何区分配乐和演唱曲目。",
+        "action": "对比器乐版与其他剪辑版，确认适用片段。",
+        "sources": [
+          {
+            "label": "示例原声页",
+            "url": "https://example.com/songs/cloud-shadow"
+          }
+        ]
+      }
+    ]
+  },
+  "audience": [
+    {
+      "song": "月台上的纸风筝",
+      "source": "视频评论",
+      "count": 2,
+      "unit": "人",
+      "detail": "虚构观众希望听木吉他版。"
+    }
+  ],
+  "audience_notes": [
+    "听众和需求均为虚构示例。"
+  ],
+  "music": {
+    "note": "本页的榜单、歌曲、艺人和榜位均为虚构。",
+    "groups": {
+      "multi": [
+        {
+          "title": "月台上的纸风筝",
+          "artist": "示例歌手甲",
+          "summary": "同一虚构发行版出现在两张示例榜。",
+          "url": "https://example.com/songs/paper-kite",
+          "action": "示例曲目页",
+          "playback": "unchecked",
+          "ranks": [
+            {
+              "label": "示例综合榜",
+              "url": "https://example.com/charts/overview",
+              "rank": 1
+            },
+            {
+              "label": "示例新歌榜",
+              "url": "https://example.com/charts/new",
+              "rank": 2
+            }
+          ]
+        }
+      ],
+      "rising": [
+        {
+          "title": "窗边电影院",
+          "artist": "示例歌手乙",
+          "summary": "样例演示单榜线索的记录方式。",
+          "url": "https://example.com/songs/window-cinema",
+          "action": "示例曲目页",
+          "playback": "unchecked",
+          "ranks": [
+            {
+              "label": "示例综合榜",
+              "url": "https://example.com/charts/overview",
+              "rank": 2
+            }
+          ]
+        }
+      ],
+      "bgm": [
+        {
+          "title": "一格云影",
+          "artist": "示例乐队甲",
+          "summary": "虚构器乐曲目，用于演示配乐栏。",
+          "url": "https://example.com/songs/cloud-shadow",
+          "action": "示例曲目页",
+          "playback": "unchecked",
+          "ranks": [
+            {
+              "label": "示例综合榜",
+              "url": "https://example.com/charts/overview",
+              "rank": 3
+            }
+          ]
+        }
+      ]
+    },
+    "charts": [
+      {
+        "name": "示例综合榜",
+        "url": "https://example.com/charts/overview",
+        "captured_at": "2025-01-15T18:00:00+08:00",
+        "released_at": "2025-01-15",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "月台上的纸风筝",
+            "artists": [
+              "示例歌手甲"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "窗边电影院",
+            "artists": [
+              "示例歌手乙"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "一格云影",
+            "artists": [
+              "示例乐队甲"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "示例新歌榜",
+        "url": "https://example.com/charts/new",
+        "captured_at": "2025-01-15T18:00:00+08:00",
+        "released_at": "2025-01-15",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "窗边电影院",
+            "artists": [
+              "示例歌手乙"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "月台上的纸风筝",
+            "artists": [
+              "示例歌手甲"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "topics": {
+    "note": "话题和互动为虚构。",
+    "items": [
+      {
+        "title": "夜班车接唱挑战",
+        "url": "https://example.com/topics/night-train-chorus",
+        "reason": "示例玩法为每人唱一句。",
+        "published_at": "2025-01-15T10:00:00+08:00",
+        "checked_at": "2025-01-15T18:00:00+08:00",
+        "likes": 320,
+        "extra": "虚构互动数据。"
+      }
+    ]
+  },
+  "videos": {
+    "note": "视频及赞评藏转为虚构。",
+    "items": [
+      {
+        "title": "一支麦克风录完两轨和声",
+        "url": "https://example.com/videos/one-microphone",
+        "author": "示例作者甲",
+        "published_at": "2025-01-15T11:00:00+08:00",
+        "checked_at": "2025-01-15T18:00:00+08:00",
+        "likes": 540,
+        "comments": 24,
+        "saves": 87,
+        "shares": 13,
+        "status": "new",
+        "reason": "示例演法用同一机位分别录主唱与和声，展示可复拍的作品记录。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "示例综合榜",
+      "url": "https://example.com/charts/overview"
+    },
+    {
+      "label": "示例新歌榜",
+      "url": "https://example.com/charts/new"
+    },
+    {
+      "label": "示例话题原帖",
+      "url": "https://example.com/topics/night-train-chorus"
+    },
+    {
+      "label": "示例视频原帖",
+      "url": "https://example.com/videos/one-microphone"
+    }
+  ],
+  "notes": [
+    "本日报全部为虚构演示数据，链接使用 example.com。"
+  ]
+}

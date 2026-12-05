@@ -1,0 +1,4 @@
+interface:
+  display_name: "音乐热点工作台"
+  short_description: "按日期积累公开音乐榜单、拍摄选题、观察线索和听众反馈"
+  default_prompt: "用 $music-hotspot-workbench 生成今天的音乐热点工作台，并说明拍摄选题的依据。"
